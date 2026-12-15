@@ -7,6 +7,17 @@ An interactive Power BI report analysing telecommunications pricing, competitive
 
 This portfolio project extends a university group assignment into a more structured business intelligence case study, with additional data validation, product segmentation, DAX calculations and report development.
 
+## My Contributions
+
+For this portfolio extension, I focused on:
+
+- Reviewing and validating the existing datasets.
+- Refining product classification and pricing comparisons.
+- Applying additional Power Query transformations.
+- Developing DAX measures and interactive Power BI visuals.
+- Analysing customer preferences and switching intentions.
+- Formulating business recommendations and documenting analytical limitations.
+
 ## Business Objectives
 
 - Analyse competitive pricing across telecommunications providers.
@@ -54,25 +65,25 @@ The four providers analysed are CelcomDigi, Maxis (including Hotlink), U Mobile 
 
 Provides an overview of product availability, provider comparisons, 5G-enabled plan share and advertised pricing.
 
-![Market Overview](screenshots/01_market_overview.png)
+![Market Overview](01_market_overview.png)
 
 ### 2. Pricing & Value Analysis
 
 Compares advertised prices, data quota categories and cost per GB for eligible capped plans.
 
-![Pricing and Value Analysis](screenshots/02_pricing_value_analysis.png)
+![Pricing and Value Analysis](02_pricing_value_analysis.png)
 
 ### 3. Customer Insights
 
 Explores customer satisfaction, monthly budgets, feature preferences and switching intentions using survey data.
 
-![Customer Insights](screenshots/03_customer_insights.png)
+![Customer Insights](03_customer_insights.png)
 
 ### 4. Individual Prepaid Analysis
 
 Demonstrates how product segmentation improves the interpretation of pricing data.
 
-![Individual Prepaid Analysis](screenshots/04_individual_prepaid_analysis.png)
+![Individual Prepaid Analysis](04_individual_prepaid_analysis.png)
 
 ## Key Findings
 
